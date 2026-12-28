@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Box Model &amp; Box Sizing — LP7 — Selectors, Box Model &amp; External CSS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+
+<style>
+.box-practice { display: flex; flex-wrap: wrap; gap: 1rem; }
+.box-practice > div { width: 180px; max-width: 100%; padding: 12px; border: 4px solid #245272; margin: 4px; background: white; color: #245272; }
+.box-practice .content-box { box-sizing: content-box; }
+.box-practice .border-box { box-sizing: border-box; }
+</style>
+<script src="../assets/practice.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP7 — Selectors, Box Model &amp; External CSS</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Box Model &amp; Box Sizing</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Box Model &amp; Box Sizing</h1><p>Content, padding, border and margin make up the box model. With border-box, declared width includes border and padding.</p></div>
+<h2 class="block-title">Live Demo</h2>
+<div class="demo-box"><div class="box-practice">
+  <div class="content-box">content-box: width 180px</div>
+  <div class="border-box">border-box: width 180px</div>
+</div></div>
+<h2 class="block-title">Code</h2>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">div</span> class=&quot;box-practice&quot;&gt;
+  &lt;<span class="tag">div</span> class=&quot;content-box&quot;&gt;content-box: width 180px&lt;/<span class="tag">div</span>&gt;
+  &lt;<span class="tag">div</span> class=&quot;border-box&quot;&gt;border-box: width 180px&lt;/<span class="tag">div</span>&gt;
+&lt;/<span class="tag">div</span>&gt;</code></pre></div><div class="code-panel"><div class="code-panel-header">CSS</div><pre tabindex="0" aria-label="CSS code sample"><code>.box-practice { display: flex; flex-wrap: wrap; gap: 1rem; }
+.box-practice &gt; div { width: 180px; max-width: 100%; padding: 12px; border: 4px solid #245272; margin: 4px; background: white; color: #245272; }
+.box-practice .content-box { box-sizing: content-box; }
+.box-practice .border-box { box-sizing: border-box; }</code></pre></div></div>
+<div class="topic-note">The course foundation uses <code>*, *::before, *::after { box-sizing: border-box; }</code>. At very narrow widths, a content-box can exceed available width because padding and borders are added.</div>
+
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="pseudo-classes.html">← Previous</a><a class="to-index" href="index.html">LP7 — Selectors, Box Model &amp; External CSS topics</a><a href="padding.html">Next →</a></nav>
+</main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
+</body>
+</html>

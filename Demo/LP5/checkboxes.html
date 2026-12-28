@@ -5,44 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Checkboxes — LP5 — Forms</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<a href="index.html">LP5 — Forms</a>
-<span class="sep">/</span>
-<span class="current">Checkboxes</span></div>
-</header>
-<main>
-<div class="topic-hero">
-  <h1>Checkboxes</h1>
-  <p>Unlike radio buttons, each checkbox is independent — a user can select any number of them, including none or all.</p>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP5 — Forms</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Checkboxes</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Checkboxes</h1><p>Checkboxes allow independent selections. Use a shared name for related choices and distinct values.</p></div>
 <h2 class="block-title">Live Demo</h2>
-<div class="demo-box">
-<label style="display:block;margin-bottom:6px;"><input type="checkbox" checked> Email me updates</label><label style="display:block;"><input type="checkbox"> Subscribe to newsletter</label>
-</div>
-
+<div class="demo-box"><form class="practice-form" action="about:blank" method="get">
+<fieldset>
+  <legend>Equipment to pack</legend>
+  <label><input type="checkbox" id="map" name="equipment" value="map"> Map</label>
+  <label><input type="checkbox" id="water" name="equipment" value="water"> Water</label>
+  <label><input type="checkbox" id="jacket" name="equipment" value="jacket"> Jacket</label>
+</fieldset>
+  <button type="submit">Submit practice form</button>
+  <p id="practice-result" role="status"></p>
+</form></div>
 <h2 class="block-title">Code</h2>
-<div class="code-blocks">
-    <div class="code-panel">
-      <div class="code-panel-header">HTML</div>
-      <pre><code>&lt;<span class="tag">label</span>&gt;&lt;<span class="tag">input</span> type=<span class="str">"checkbox"</span>&gt; Email me updates&lt;/<span class="tag">label</span>&gt;
-&lt;<span class="tag">label</span>&gt;&lt;<span class="tag">input</span> type=<span class="str">"checkbox"</span>&gt; Subscribe to newsletter&lt;/<span class="tag">label</span>&gt;</code></pre>
-    </div>
-</div>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">form</span> class=&quot;practice-form&quot; action=&quot;about:blank&quot; method=&quot;get&quot;&gt;
+&lt;<span class="tag">fieldset</span>&gt;
+  &lt;<span class="tag">legend</span>&gt;Equipment to pack&lt;/<span class="tag">legend</span>&gt;
+  &lt;<span class="tag">label</span>&gt;&lt;<span class="tag">input</span> type=&quot;checkbox&quot; id=&quot;map&quot; name=&quot;equipment&quot; value=&quot;map&quot;&gt; Map&lt;/<span class="tag">label</span>&gt;
+  &lt;<span class="tag">label</span>&gt;&lt;<span class="tag">input</span> type=&quot;checkbox&quot; id=&quot;water&quot; name=&quot;equipment&quot; value=&quot;water&quot;&gt; Water&lt;/<span class="tag">label</span>&gt;
+  &lt;<span class="tag">label</span>&gt;&lt;<span class="tag">input</span> type=&quot;checkbox&quot; id=&quot;jacket&quot; name=&quot;equipment&quot; value=&quot;jacket&quot;&gt; Jacket&lt;/<span class="tag">label</span>&gt;
+&lt;/<span class="tag">fieldset</span>&gt;
+  &lt;<span class="tag">button</span> type=&quot;submit&quot;&gt;Submit practice form&lt;/<span class="tag">button</span>&gt;
+  &lt;<span class="tag">p</span> id=&quot;practice-result&quot; role=&quot;status&quot;&gt;&lt;/<span class="tag">p</span>&gt;
+&lt;/<span class="tag">form</span>&gt;</code></pre></div></div>
+<div class="topic-note">Use fictional data only. Native validation runs first; the reference site cancels submission and shows a local message. The action points to about:blank (a local blank browser page), not a server. If scripting is disabled, the practice result message will not appear; no server submission is made. The HTML demonstrates GET; POST sends a request body to a server endpoint. GitHub Pages does not process form submissions. Unchecked checkboxes are not submitted.</div>
 
-
-<nav class="topic-footnav">
-  <a href="radio-fieldset.html">← Previous</a>
-  <a class="to-index" href="index.html">LP5 — Forms topics</a>
-  <a href="dropdown-optgroup.html">Next →</a>
-</nav>
-
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="radio-fieldset.html">← Previous</a><a class="to-index" href="index.html">LP5 — Forms topics</a><a href="dropdown-optgroup.html">Next →</a></nav>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

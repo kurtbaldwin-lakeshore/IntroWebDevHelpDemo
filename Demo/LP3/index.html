@@ -5,51 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LP3 — Links &amp; Multi-Page Sites — Topics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<span class="current">LP3 — Links &amp; Multi-Page Sites</span></div>
-</header>
-<main>
-<h1 class="hub-title">LP3 — Links &amp; Multi-Page Sites</h1>
-<p class="hub-sub">Connecting pages together, and the accessibility patterns every link needs.</p>
-<div class="card-grid">
-<a class="lp-card" href="anchor-tags.html">
-  <span class="lp-num">01</span>
-  <span class="lp-name">Anchor Tags &amp; href</span>
-  <p class="lp-desc">The basic link, pointing to another page.</p>
-</a>
-<a class="lp-card" href="relative-absolute-paths.html">
-  <span class="lp-num">02</span>
-  <span class="lp-name">Relative vs. Absolute Paths</span>
-  <p class="lp-desc">Why css/style.css breaks differently than /css/style.css.</p>
-</a>
-<a class="lp-card" href="target-rel.html">
-  <span class="lp-num">03</span>
-  <span class="lp-name">target &amp; rel</span>
-  <p class="lp-desc">Opening a link in a new tab, safely.</p>
-</a>
-<a class="lp-card" href="fragment-links.html">
-  <span class="lp-num">04</span>
-  <span class="lp-name">Fragment Links</span>
-  <p class="lp-desc">Jumping to a section on the same page.</p>
-</a>
-<a class="lp-card" href="skip-navigation.html">
-  <span class="lp-num">05</span>
-  <span class="lp-name">Skip Navigation Links</span>
-  <p class="lp-desc">The first link on every page, for keyboard users.</p>
-</a>
-<a class="lp-card" href="mailto-links.html">
-  <span class="lp-num">06</span>
-  <span class="lp-name">mailto Links</span>
-  <p class="lp-desc">A link that opens the visitor’s email client.</p>
-</a>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">LP3 — Links &amp; Multi-Page Sites</span></nav></header>
+<main id="main" tabindex="-1">
+<h1 class="hub-title">LP3 — Links &amp; Multi-Page Sites</h1><p class="hub-sub">Connecting pages together, and the accessibility patterns every link needs.</p><div class="card-grid"><a class="lp-card" href="anchor-tags.html"><span class="lp-num">01</span><span class="lp-name">Anchor Tags</span><p class="lp-desc">An anchor connects to an actual page or resource. Link text should explain where it leads.</p></a><a class="lp-card" href="relative-absolute-paths.html"><span class="lp-num">02</span><span class="lp-name">Relative &amp; Absolute Paths</span><p class="lp-desc">Relative paths are resolved from the current document; a full absolute URL includes its origin.</p></a><a class="lp-card" href="target-rel.html"><span class="lp-num">03</span><span class="lp-name">Opening a New Tab</span><p class="lp-desc">Use a new tab only when helpful, tell the visitor, and use rel for explicit safety.</p></a><a class="lp-card" href="fragment-links.html"><span class="lp-num">04</span><span class="lp-name">Fragment Links</span><p class="lp-desc">A fragment points to a matching unique id on this page.</p></a><a class="lp-card" href="skip-navigation.html"><span class="lp-num">05</span><span class="lp-name">Skip Navigation</span><p class="lp-desc">The skip link is the first focusable element in body and moves focus to main. Try Tab from the top of this page, then Enter.</p></a><a class="lp-card" href="mailto-links.html"><span class="lp-num">06</span><span class="lp-name">Email Links</span><p class="lp-desc">A mailto link opens a configured email application. This is an example address; do not send a message.</p></a><a class="lp-card" href="phone-download-links.html"><span class="lp-num">07</span><span class="lp-name">Telephone &amp; Download Links</span><p class="lp-desc">tel: hands off to a phone application; download requests a file download from the same origin.</p></a><a class="lp-card" href="multi-page-navigation.html"><span class="lp-num">08</span><span class="lp-name">Multi-page Navigation</span><p class="lp-desc">Use consistent navigation on every page and indicate the current page with aria-current=&quot;page&quot;.</p></a></div>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>List Marker Styles — LP6 — Intro to CSS (Inline Styles)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP6 — Intro to CSS (Inline Styles)</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">List Marker Styles</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>List Marker Styles</h1><p>Use CSS list-style-type to change markers without changing list semantics. These inline examples are appropriate for LP6.</p></div>
+<h2 class="block-title">Live Demo</h2>
+<div class="demo-box"><h3>Filled disc</h3>
+<ul style="list-style-type: disc;"><li>Map</li><li>Water</li></ul>
+<h3>Open circle</h3>
+<ul style="list-style-type: circle;"><li>Map</li><li>Water</li></ul>
+<h3>Square</h3>
+<ul style="list-style-type: square;"><li>Map</li><li>Water</li></ul>
+<h3>No visible markers</h3>
+<ul style="list-style-type: none;" role="list"><li>Map</li><li>Water</li></ul>
+<h3>Uppercase Roman numerals</h3>
+<ol style="list-style-type: upper-roman;"><li>Plan</li><li>Build</li></ol>
+<h3>Lowercase Roman numerals</h3>
+<ol style="list-style-type: lower-roman;"><li>Plan</li><li>Build</li></ol>
+<h3>Uppercase letters</h3>
+<ol style="list-style-type: upper-alpha;"><li>Plan</li><li>Build</li></ol>
+<h3>Lowercase letters</h3>
+<ol style="list-style-type: lower-alpha;"><li>Plan</li><li>Build</li></ol>
+<h3>Decimal with leading zero</h3>
+<ol style="list-style-type: decimal-leading-zero;"><li>Plan</li><li>Build</li></ol></div>
+<h2 class="block-title">Code</h2>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">h3</span>&gt;Filled disc&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ul</span> style=&quot;list-style-type: disc;&quot;&gt;&lt;<span class="tag">li</span>&gt;Map&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Water&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ul</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Open circle&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ul</span> style=&quot;list-style-type: circle;&quot;&gt;&lt;<span class="tag">li</span>&gt;Map&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Water&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ul</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Square&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ul</span> style=&quot;list-style-type: square;&quot;&gt;&lt;<span class="tag">li</span>&gt;Map&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Water&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ul</span>&gt;
+&lt;<span class="tag">h3</span>&gt;No visible markers&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ul</span> style=&quot;list-style-type: none;&quot; role=&quot;list&quot;&gt;&lt;<span class="tag">li</span>&gt;Map&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Water&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ul</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Uppercase Roman numerals&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> style=&quot;list-style-type: upper-roman;&quot;&gt;&lt;<span class="tag">li</span>&gt;Plan&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Build&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Lowercase Roman numerals&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> style=&quot;list-style-type: lower-roman;&quot;&gt;&lt;<span class="tag">li</span>&gt;Plan&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Build&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Uppercase letters&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> style=&quot;list-style-type: upper-alpha;&quot;&gt;&lt;<span class="tag">li</span>&gt;Plan&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Build&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Lowercase letters&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> style=&quot;list-style-type: lower-alpha;&quot;&gt;&lt;<span class="tag">li</span>&gt;Plan&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Build&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Decimal with leading zero&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> style=&quot;list-style-type: decimal-leading-zero;&quot;&gt;&lt;<span class="tag">li</span>&gt;Plan&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Build&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;</code></pre></div></div>
+<div class="topic-note">Never use obsolete ul type="square", "circle", or "disc". Choose ul or ol based on meaning, then use CSS for appearance. When markers are removed, role="list" helps preserve list announcement in some browsers.</div>
+
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="border-border-radius.html">← Previous</a><a class="to-index" href="index.html">LP6 — Intro to CSS (Inline Styles) topics</a><a href="css-methods.html">Next →</a></nav>
+</main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
+</body>
+</html>

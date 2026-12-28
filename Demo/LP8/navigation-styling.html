@@ -5,53 +5,43 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Navigation Styling — LP8 — Typography, Navigation &amp; Accessibility</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+<style>
+.nav-practice { --primary: #245272; display: flex; flex-wrap: wrap; gap: .5rem; }
+.nav-practice a { padding: .5rem .75rem; background: white; color: var(--primary); border: 2px solid var(--primary); }
+.nav-practice a[aria-current="page"] { background: var(--primary); color: white; font-weight: bold; }
+.nav-practice a:hover, .nav-practice a:focus-visible { text-decoration: underline; }
+.nav-practice a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; box-shadow: 0 0 0 5px #245272; }
+</style>
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<a href="index.html">LP8 — Typography, Navigation &amp; Accessibility</a>
-<span class="sep">/</span>
-<span class="current">Navigation Styling</span></div>
-</header>
-<main>
-<div class="topic-hero">
-  <h1>Navigation Styling</h1>
-  <p>A real navigation bar combines Flexbox layout with pseudo-class states and aria-current to mark the active page.</p>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP8 — Typography, Navigation &amp; Accessibility</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Navigation Styling</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Navigation Styling</h1><p>Combine real links, a current-page marker, wrapping Flexbox and visible interactive states.</p></div>
 <h2 class="block-title">Live Demo</h2>
-<div class="demo-box">
-<nav style="display:flex;gap:4px;background:#1B1F3B;padding:8px;border-radius:8px;"><a href="#" style="color:#fff;padding:8px 14px;border-radius:6px;background:#3A7CA5;text-decoration:none;font-size:0.9rem;">Home</a><a href="#" style="color:#C6CAE6;padding:8px 14px;border-radius:6px;text-decoration:none;font-size:0.9rem;">About</a><a href="#" style="color:#C6CAE6;padding:8px 14px;border-radius:6px;text-decoration:none;font-size:0.9rem;">Contact</a></nav>
-</div>
-
+<div class="demo-box"><nav class="nav-practice" aria-label="Style demonstration">
+  <a href="../LP8/navigation-styling.html" aria-current="page">Navigation</a>
+  <a href="../LP8/focus-visible.html">Focus</a>
+  <a href="../LP8/styled-forms.html">Forms</a>
+</nav></div>
 <h2 class="block-title">Code</h2>
-<div class="code-blocks two-col">
-    <div class="code-panel">
-      <div class="code-panel-header">HTML</div>
-      <pre><code>&lt;<span class="tag">nav</span>&gt;
-  &lt;<span class="tag">a</span> href=<span class="str">"index.html"</span> aria-current=<span class="str">"page"</span>&gt;Home&lt;/<span class="tag">a</span>&gt;
-  &lt;<span class="tag">a</span> href=<span class="str">"about.html"</span>&gt;About&lt;/<span class="tag">a</span>&gt;
-  &lt;<span class="tag">a</span> href=<span class="str">"contact.html"</span>&gt;Contact&lt;/<span class="tag">a</span>&gt;
-&lt;/<span class="tag">nav</span>&gt;</code></pre>
-    </div>
-    <div class="code-panel">
-      <div class="code-panel-header">style.css</div>
-      <pre><code>nav { <span class="prop">display</span>: flex; <span class="prop">gap</span>: 4px; }
-nav a { <span class="prop">padding</span>: 8px 14px; <span class="prop">border-radius</span>: 6px; }
-nav a[aria-current="page"] { <span class="prop">background</span>: var(--color-primary); <span class="prop">color</span>: #fff; }</code></pre>
-    </div>
-</div>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">nav</span> class=&quot;nav-practice&quot; aria-label=&quot;Style demonstration&quot;&gt;
+  &lt;<span class="tag">a</span> href=&quot;../LP8/navigation-styling.html&quot; aria-current=&quot;page&quot;&gt;Navigation&lt;/<span class="tag">a</span>&gt;
+  &lt;<span class="tag">a</span> href=&quot;../LP8/focus-visible.html&quot;&gt;Focus&lt;/<span class="tag">a</span>&gt;
+  &lt;<span class="tag">a</span> href=&quot;../LP8/styled-forms.html&quot;&gt;Forms&lt;/<span class="tag">a</span>&gt;
+&lt;/<span class="tag">nav</span>&gt;</code></pre></div><div class="code-panel"><div class="code-panel-header">CSS</div><pre tabindex="0" aria-label="CSS code sample"><code>.nav-practice { --primary: #245272; display: flex; flex-wrap: wrap; gap: .5rem; }
+.nav-practice a { padding: .5rem .75rem; background: white; color: var(--primary); border: 2px solid var(--primary); }
+.nav-practice a[aria-current=&quot;page&quot;] { background: var(--primary); color: white; font-weight: bold; }
+.nav-practice a:hover, .nav-practice a:focus-visible { text-decoration: underline; }
+.nav-practice a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; box-shadow: 0 0 0 5px #245272; }</code></pre></div></div>
 
 
-<nav class="topic-footnav">
-  <a href="typographic-scale.html">← Previous</a>
-  <a class="to-index" href="index.html">LP8 — Typography, Navigation &amp; Accessibility topics</a>
-  <a href="background-image.html">Next →</a>
-</nav>
-
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="background-image.html">← Previous</a><a class="to-index" href="index.html">LP8 — Typography, Navigation &amp; Accessibility topics</a><a href="focus-visible.html">Next →</a></nav>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Float &amp; Clear — LP7 — Selectors, Box Model &amp; External CSS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+
+<style>
+.float-practice { display: flow-root; }
+.float-practice img { float: left; width: 40%; max-width: 12rem; height: auto; margin: 0 1rem .5rem 0; }
+.float-practice .clear { clear: both; }
+</style>
+<script src="../assets/practice.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP7 — Selectors, Box Model &amp; External CSS</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Float &amp; Clear</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Float &amp; Clear</h1><p>Float is useful for wrapping text around an image, while flexbox is usually better for layout.</p></div>
+<h2 class="block-title">Live Demo</h2>
+<div class="demo-box"><div class="float-practice">
+  <img src="../assets/images/nordic-trail.jpg" width="1600" height="840" alt="Winter trail scenery">
+  <p>Follow the trail, check conditions, and pack your map. The paragraph flows around the image while space remains beside it. On narrow screens, text continues below the image.</p>
+  <p class="clear">This paragraph starts below the float.</p>
+</div></div>
+<h2 class="block-title">Code</h2>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">div</span> class=&quot;float-practice&quot;&gt;
+  &lt;<span class="tag">img</span> src=&quot;../assets/images/nordic-trail.jpg&quot; width=&quot;1600&quot; height=&quot;840&quot; alt=&quot;Winter trail scenery&quot;&gt;
+  &lt;<span class="tag">p</span>&gt;Follow the trail, check conditions, and pack your map. The paragraph flows around the image while space remains beside it. On narrow screens, text continues below the image.&lt;/<span class="tag">p</span>&gt;
+  &lt;<span class="tag">p</span> class=&quot;clear&quot;&gt;This paragraph starts below the float.&lt;/<span class="tag">p</span>&gt;
+&lt;/<span class="tag">div</span>&gt;</code></pre></div><div class="code-panel"><div class="code-panel-header">CSS</div><pre tabindex="0" aria-label="CSS code sample"><code>.float-practice { display: flow-root; }
+.float-practice img { float: left; width: 40%; max-width: 12rem; height: auto; margin: 0 1rem .5rem 0; }
+.float-practice .clear { clear: both; }</code></pre></div></div>
+
+
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="display.html">← Previous</a><a class="to-index" href="index.html">LP7 — Selectors, Box Model &amp; External CSS topics</a><a href="positioning.html">Next →</a></nav>
+</main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
+</body>
+</html>

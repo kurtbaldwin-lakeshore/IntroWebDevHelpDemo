@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Data Tables — LP9 — Responsive Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+
+<style>
+.wide-table { max-width: 100%; overflow-x: auto; }
+.wide-table table { min-width: 36rem; border-collapse: collapse; }
+.wide-table th, .wide-table td { padding: .5rem; border: 1px solid currentColor; }
+.wide-table:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+</style>
+<script src="../assets/practice.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP9 — Responsive Design</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Responsive Data Tables</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Responsive Data Tables</h1><p>Keep data table semantics. A labeled, keyboard-focusable scroll container allows a wide table to scroll without overflowing the page.</p></div>
+<h2 class="block-title">Live Demo</h2>
+<div class="demo-box"><div class="wide-table" tabindex="0" role="region" aria-label="Trail details table, scroll horizontally if needed">
+  <table>
+    <caption>Fictional Trail Details</caption>
+    <thead><tr><th scope="col">Trail</th><th scope="col">Distance</th><th scope="col">Surface</th><th scope="col">Difficulty</th><th scope="col">Season</th></tr></thead>
+    <tbody><tr><th scope="row">North Loop</th><td>2 miles</td><td>Gravel</td><td>Easy</td><td>Spring</td></tr>
+    <tr><th scope="row">Pine Ridge</th><td>4 miles</td><td>Rock</td><td>Moderate</td><td>Autumn</td></tr></tbody>
+  </table>
+</div></div>
+<h2 class="block-title">Code</h2>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">div</span> class=&quot;wide-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;Trail details table, scroll horizontally if needed&quot;&gt;
+  &lt;<span class="tag">table</span>&gt;
+    &lt;<span class="tag">caption</span>&gt;Fictional Trail Details&lt;/<span class="tag">caption</span>&gt;
+    &lt;<span class="tag">thead</span>&gt;&lt;<span class="tag">tr</span>&gt;&lt;<span class="tag">th</span> scope=&quot;col&quot;&gt;Trail&lt;/<span class="tag">th</span>&gt;&lt;<span class="tag">th</span> scope=&quot;col&quot;&gt;Distance&lt;/<span class="tag">th</span>&gt;&lt;<span class="tag">th</span> scope=&quot;col&quot;&gt;Surface&lt;/<span class="tag">th</span>&gt;&lt;<span class="tag">th</span> scope=&quot;col&quot;&gt;Difficulty&lt;/<span class="tag">th</span>&gt;&lt;<span class="tag">th</span> scope=&quot;col&quot;&gt;Season&lt;/<span class="tag">th</span>&gt;&lt;/<span class="tag">tr</span>&gt;&lt;/<span class="tag">thead</span>&gt;
+    &lt;<span class="tag">tbody</span>&gt;&lt;<span class="tag">tr</span>&gt;&lt;<span class="tag">th</span> scope=&quot;row&quot;&gt;North Loop&lt;/<span class="tag">th</span>&gt;&lt;<span class="tag">td</span>&gt;2 miles&lt;/<span class="tag">td</span>&gt;&lt;<span class="tag">td</span>&gt;Gravel&lt;/<span class="tag">td</span>&gt;&lt;<span class="tag">td</span>&gt;Easy&lt;/<span class="tag">td</span>&gt;&lt;<span class="tag">td</span>&gt;Spring&lt;/<span class="tag">td</span>&gt;&lt;/<span class="tag">tr</span>&gt;
+    &lt;<span class="tag">tr</span>&gt;&lt;<span class="tag">th</span> scope=&quot;row&quot;&gt;Pine Ridge&lt;/<span class="tag">th</span>&gt;&lt;<span class="tag">td</span>&gt;4 miles&lt;/<span class="tag">td</span>&gt;&lt;<span class="tag">td</span>&gt;Rock&lt;/<span class="tag">td</span>&gt;&lt;<span class="tag">td</span>&gt;Moderate&lt;/<span class="tag">td</span>&gt;&lt;<span class="tag">td</span>&gt;Autumn&lt;/<span class="tag">td</span>&gt;&lt;/<span class="tag">tr</span>&gt;&lt;/<span class="tag">tbody</span>&gt;
+  &lt;/<span class="tag">table</span>&gt;
+&lt;/<span class="tag">div</span>&gt;</code></pre></div><div class="code-panel"><div class="code-panel-header">CSS</div><pre tabindex="0" aria-label="CSS code sample"><code>.wide-table { max-width: 100%; overflow-x: auto; }
+.wide-table table { min-width: 36rem; border-collapse: collapse; }
+.wide-table th, .wide-table td { padding: .5rem; border: 1px solid currentColor; }
+.wide-table:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }</code></pre></div></div>
+
+
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="responsive-images.html">← Previous</a><a class="to-index" href="index.html">LP9 — Responsive Design topics</a><a href="accessibility-audit.html">Next →</a></nav>
+</main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
+</body>
+</html>

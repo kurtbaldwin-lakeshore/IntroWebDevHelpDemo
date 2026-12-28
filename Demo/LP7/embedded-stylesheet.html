@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Embedded Stylesheet — LP7 — Selectors, Box Model &amp; External CSS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP7 — Selectors, Box Model &amp; External CSS</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Embedded Stylesheet</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Embedded Stylesheet</h1><p>Place CSS rules inside a style element in head; the styles apply to that page.</p></div>
+<h2 class="block-title">Live Demo</h2>
+<div class="demo-box"><iframe class="sample-frame" src="samples/embedded.html" title="Embedded stylesheet demonstration"></iframe><p><a href="samples/embedded.html">Open the embedded example</a></p></div>
+<h2 class="block-title">Code</h2>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;!DOCTYPE html&gt;
+&lt;<span class="tag">html</span> lang=&quot;en&quot;&gt;
+&lt;<span class="tag">head</span>&gt;
+  &lt;<span class="tag">meta</span> charset=&quot;UTF-8&quot;&gt;
+  &lt;<span class="tag">meta</span> name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;<span class="tag">title</span>&gt;Embedded CSS&lt;/<span class="tag">title</span>&gt;
+  &lt;<span class="tag">style</span>&gt;
+    body {
+      color: #245272;
+      background: #fff;
+      font-family: system-ui, sans-serif;
+    }
+    h1 { color: #245272; }
+    a { color: #245272; }
+  &lt;/<span class="tag">style</span>&gt;
+&lt;/<span class="tag">head</span>&gt;
+&lt;<span class="tag">body</span>&gt;
+  &lt;<span class="tag">a</span> href=&quot;#main&quot;&gt;Skip to main content&lt;/<span class="tag">a</span>&gt;
+&lt;<span class="tag">main</span> id=&quot;main&quot; tabindex=&quot;-1&quot;&gt;&lt;<span class="tag">h1</span>&gt;Trail notes&lt;/<span class="tag">h1</span>&gt;&lt;<span class="tag">p</span>&gt;Styled by the style element in head.&lt;/<span class="tag">p</span>&gt;&lt;/<span class="tag">main</span>&gt;&lt;<span class="tag">footer</span>&gt;Practice&lt;/<span class="tag">footer</span>&gt;
+&lt;/<span class="tag">body</span>&gt;
+&lt;/<span class="tag">html</span>&gt;</code></pre></div></div>
+
+
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="index.html">← LP topics</a><a class="to-index" href="index.html">LP7 — Selectors, Box Model &amp; External CSS topics</a><a href="external-stylesheet.html">Next →</a></nav>
+</main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
+</body>
+</html>

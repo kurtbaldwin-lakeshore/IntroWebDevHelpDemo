@@ -5,72 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HTML Syntax Basics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<span class="current">HTML Syntax Basics</span></div>
-</header>
-<main>
-<h1 class="hub-title">HTML Syntax Basics</h1>
-<p class="hub-sub">Every tag and pattern covered from LP1 through LP5 — the complete HTML toolkit before CSS is introduced.</p>
-<div class="syntax-group">
-  <h2>Document Structure</h2>
-  <p class="syntax-group-note">Every page starts with this shell.</p>
-  <div class="syntax-row"><code class="syn-name">&lt;!DOCTYPE html&gt;</code><p class="syn-desc">Must be the very first line of every HTML file.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;html lang="en"&gt;</code><p class="syn-desc">Wraps the whole page; lang tells assistive tech what language to read in.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;head&gt;</code><p class="syn-desc">Holds meta info — not visible on the page itself.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;meta charset="UTF-8"&gt;</code><p class="syn-desc">Sets the character encoding.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;meta name="viewport" ...&gt;</code><p class="syn-desc">Tells mobile browsers to use the real device width.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;title&gt;</code><p class="syn-desc">The text shown in the browser tab.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;body&gt;</code><p class="syn-desc">Everything visible on the page goes here.</p></div>
-</div>
-<div class="syntax-group">
-  <h2>Text & Headings</h2>
-  
-  <div class="syntax-row"><code class="syn-name">&lt;h1&gt; – &lt;h3&gt;</code><p class="syn-desc">Heading levels. Exactly one h1 per page; h2/h3 nest underneath in order.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;p&gt;</code><p class="syn-desc">A paragraph of body text.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;strong&gt;</code><p class="syn-desc">Semantic emphasis (renders bold).</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;em&gt;</code><p class="syn-desc">Semantic emphasis (renders italic).</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;!-- comment --&gt;</code><p class="syn-desc">A note in the code that never renders on the page.</p></div>
-</div>
-<div class="syntax-group">
-  <h2>Lists</h2>
-  
-  <div class="syntax-row"><code class="syn-name">&lt;ol&gt; / &lt;li&gt;</code><p class="syn-desc">Ordered (numbered) list, when sequence matters.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;ul&gt; / &lt;li&gt;</code><p class="syn-desc">Unordered (bulleted) list, when order doesn’t matter.</p></div>
-</div>
-<div class="syntax-group">
-  <h2>Images & Tables</h2>
-  
-  <div class="syntax-row"><code class="syn-name">&lt;img src="" alt=""&gt;</code><p class="syn-desc">Every image needs alt — descriptive text, or alt="" if purely decorative.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;table&gt; / &lt;caption&gt;</code><p class="syn-desc">A data table, named by its caption.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;thead&gt; / &lt;th&gt;</code><p class="syn-desc">The header row — th cells are announced differently than td by screen readers.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;tbody&gt; / &lt;tr&gt; / &lt;td&gt;</code><p class="syn-desc">The table body: rows and data cells.</p></div>
-</div>
-<div class="syntax-group">
-  <h2>Links</h2>
-  
-  <div class="syntax-row"><code class="syn-name">&lt;a href=""&gt;</code><p class="syn-desc">A link. href is where it points.</p></div>
-<div class="syntax-row"><code class="syn-name">target="_blank" rel="noopener noreferrer"</code><p class="syn-desc">Opens in a new tab, safely. Always use them together.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;a href="#section-id"&gt;</code><p class="syn-desc">A fragment link — jumps to an id elsewhere on the same page.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;a href="mailto:..."&gt;</code><p class="syn-desc">Opens the visitor’s email client.</p></div>
-<div class="syntax-row"><code class="syn-name">Skip navigation link</code><p class="syn-desc">The first focusable element in body, for keyboard users.</p></div>
-</div>
-<div class="syntax-group">
-  <h2>Forms</h2>
-  
-  <div class="syntax-row"><code class="syn-name">&lt;input type="text/email/tel/number/date"&gt;</code><p class="syn-desc">Common single-line input types.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;input type="radio"&gt;</code><p class="syn-desc">Pick exactly one from a group — wrap the group in fieldset/legend.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;input type="checkbox"&gt;</code><p class="syn-desc">Independent on/off — any number can be checked.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;select&gt; / &lt;optgroup&gt;</code><p class="syn-desc">A dropdown; optgroup labels categories within it.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;textarea&gt;</code><p class="syn-desc">A multi-line text box.</p></div>
-<div class="syntax-row"><code class="syn-name">&lt;label for="..."&gt;</code><p class="syn-desc">for must match the input’s id exactly — required on every input.</p></div>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">HTML Syntax Basics</span></nav></header>
+<main id="main" tabindex="-1">
+<h1 class="hub-title">HTML Syntax Basics</h1><p class="hub-sub">Syntax and working examples by Learning Plan.</p><section class="syntax-group"><h2>LP1 — The Web Editor &amp; First HTML</h2><div class="syntax-row"><code class="syn-name">&lt;!DOCTYPE html&gt; · html lang · head · meta · title · body · main</code><p class="syn-desc"><a href="../LP1/document-shell.html">HTML Document Shell</a> — Start with a complete, valid document. Browsers may recover from missing tags, but explicit structure is our course standard.</p></div><div class="syntax-row"><code class="syn-name">h1–h6</code><p class="syn-desc"><a href="../LP1/headings.html">Headings (h1–h6)</a> — Use one h1 per course page and nest headings in logical order. Use only the levels your content needs.</p></div><div class="syntax-row"><code class="syn-name">p</code><p class="syn-desc"><a href="../LP1/paragraphs.html">Paragraphs</a> — The default container for body text.</p></div><div class="syntax-row"><code class="syn-name">strong · em</code><p class="syn-desc"><a href="../LP1/strong-em.html">strong &amp; em</a> — Strong identifies importance; em identifies stress emphasis. Browsers typically render them bold or italic; assistive technology behavior varies.</p></div><div class="syntax-row"><code class="syn-name">&lt;!-- comment --&gt;</code><p class="syn-desc"><a href="../LP1/comments.html">HTML Comments</a> — Notes for developers that never render.</p></div><div class="syntax-row"><code class="syn-name">id · attributes · br</code><p class="syn-desc"><a href="../LP1/elements-attributes.html">Elements, Attributes &amp; Nesting</a> — An element includes a tag and its content, where applicable. Attributes provide information; void elements do not have closing tags.</p></div><div class="syntax-row"><code class="syn-name">index.html · validation</code><p class="syn-desc"><a href="../LP1/practice-workflow.html">Files, Folders &amp; HTML Validation</a> — Create a separate project folder, save as index.html, open in Chrome, edit, save and refresh.</p></div></section><section class="syntax-group"><h2>LP2 — Lists, Images &amp; Tables</h2><div class="syntax-row"><code class="syn-name">ul · li · nested ul</code><p class="syn-desc"><a href="../LP2/unordered-lists.html">Unordered Lists</a> — Use ul for items with no required sequence. Each item is an li; a nested list belongs inside an li.</p></div><div class="syntax-row"><code class="syn-name">ol · li · type=&quot;I/i/A/a&quot; · start · reversed</code><p class="syn-desc"><a href="../LP2/ordered-lists.html">Ordered Lists</a> — Use ol when sequence matters. HTML type changes the numbering; start and reversed control the sequence.</p></div><div class="syntax-row"><code class="syn-name">&amp;amp; · &amp;lt; · &amp;gt; · &amp;quot; · &amp;copy;</code><p class="syn-desc"><a href="../LP2/special-characters.html">Special Characters &amp; HTML Entities</a> — Use character references for reserved characters or symbols.</p></div><div class="syntax-row"><code class="syn-name">img src · alt · figure · figcaption</code><p class="syn-desc"><a href="../LP2/images-alt-text.html">Images &amp; Alt Text</a> — Real images use src and alt. Describe an informative image in context; a redundant decorative image uses empty alt.</p></div><div class="syntax-row"><code class="syn-name">table · caption · thead · tbody · th scope=&quot;col&quot; · th scope=&quot;row&quot; · td</code><p class="syn-desc"><a href="../LP2/data-tables.html">Data Tables</a> — Use a table for related data, not page layout. Provide a caption, table sections, and explicit header scopes.</p></div></section><section class="syntax-group"><h2>LP3 — Links &amp; Multi-Page Sites</h2><div class="syntax-row"><code class="syn-name">a href</code><p class="syn-desc"><a href="../LP3/anchor-tags.html">Anchor Tags</a> — An anchor connects to an actual page or resource. Link text should explain where it leads.</p></div><div class="syntax-row"><code class="syn-name">relative · ../ · https://</code><p class="syn-desc"><a href="../LP3/relative-absolute-paths.html">Relative &amp; Absolute Paths</a> — Relative paths are resolved from the current document; a full absolute URL includes its origin.</p></div><div class="syntax-row"><code class="syn-name">target=&quot;_blank&quot; · rel=&quot;noopener noreferrer&quot;</code><p class="syn-desc"><a href="../LP3/target-rel.html">Opening a New Tab</a> — Use a new tab only when helpful, tell the visitor, and use rel for explicit safety.</p></div><div class="syntax-row"><code class="syn-name">href=&quot;#id&quot; · id</code><p class="syn-desc"><a href="../LP3/fragment-links.html">Fragment Links</a> — A fragment points to a matching unique id on this page.</p></div><div class="syntax-row"><code class="syn-name">a href=&quot;#main&quot; · main id=&quot;main&quot;</code><p class="syn-desc"><a href="../LP3/skip-navigation.html">Skip Navigation</a> — The skip link is the first focusable element in body and moves focus to main. Try Tab from the top of this page, then Enter.</p></div><div class="syntax-row"><code class="syn-name">mailto:</code><p class="syn-desc"><a href="../LP3/mailto-links.html">Email Links</a> — A mailto link opens a configured email application. This is an example address; do not send a message.</p></div><div class="syntax-row"><code class="syn-name">tel: · download</code><p class="syn-desc"><a href="../LP3/phone-download-links.html">Telephone &amp; Download Links</a> — tel: hands off to a phone application; download requests a file download from the same origin.</p></div><div class="syntax-row"><code class="syn-name">nav · aria-current=&quot;page&quot;</code><p class="syn-desc"><a href="../LP3/multi-page-navigation.html">Multi-page Navigation</a> — Use consistent navigation on every page and indicate the current page with aria-current=&quot;page&quot;.</p></div></section><section class="syntax-group"><h2>LP4 — Semantic HTML5</h2><div class="syntax-row"><code class="syn-name">header · nav · main · section · article · aside · footer · div · span</code><p class="syn-desc"><a href="../LP4/semantic-elements.html">Semantic Elements</a> — Semantic elements describe the purpose of content; div and span are generic containers.</p></div><div class="syntax-row"><code class="syn-name">Validation &amp; Troubleshooting</code><p class="syn-desc"><a href="../LP4/validation-troubleshooting.html">Validation &amp; Troubleshooting</a> — Validate HTML and recheck after each repair. Browsers may render invalid markup anyway.</p></div><div class="syntax-row"><code class="syn-name">Publishing &amp; File Transfer</code><p class="syn-desc"><a href="../LP4/publishing-file-transfer.html">Publishing &amp; File Transfer</a> — GitHub stores versioned files; GitHub Pages serves static sites. FTP/SFTP are file transfer methods, not Git.</p></div></section><section class="syntax-group"><h2>LP5 — Forms</h2><div class="syntax-row"><code class="syn-name">form action method · button type=&quot;submit&quot;</code><p class="syn-desc"><a href="../LP5/form-element.html">Complete Form Element</a> — Wrap controls inside form; use action, method, associated labels, names and a submit button.</p></div><div class="syntax-row"><code class="syn-name">label for · id · name</code><p class="syn-desc"><a href="../LP5/labels.html">Labels &amp; Input Names</a> — A visible label for matches the control id. The name is the key used in submission. Click the label to focus the input.</p></div><div class="syntax-row"><code class="syn-name">input type=&quot;text/email/tel/number/date/url&quot;</code><p class="syn-desc"><a href="../LP5/input-types.html">Common Input Types</a> — Input types give browsers appropriate controls and validation.</p></div><div class="syntax-row"><code class="syn-name">fieldset · legend · radio · name · value</code><p class="syn-desc"><a href="../LP5/radio-fieldset.html">Radio Buttons &amp; Fieldset</a> — Use the same name to group radio choices and meaningful values for submission. A required group needs one selection.</p></div><div class="syntax-row"><code class="syn-name">checkbox · name · value</code><p class="syn-desc"><a href="../LP5/checkboxes.html">Checkboxes</a> — Checkboxes allow independent selections. Use a shared name for related choices and distinct values.</p></div><div class="syntax-row"><code class="syn-name">select · option · optgroup · value</code><p class="syn-desc"><a href="../LP5/dropdown-optgroup.html">Dropdown &amp; Optgroup</a> — Select allows one choice by default; optgroup groups related options. Meaningful option values are submitted.</p></div><div class="syntax-row"><code class="syn-name">textarea · rows · maxlength</code><p class="syn-desc"><a href="../LP5/textarea.html">Textarea</a> — Use textarea for multi-line responses. Its visible label and name are still required for this course.</p></div><div class="syntax-row"><code class="syn-name">required · min · max · submit</code><p class="syn-desc"><a href="../LP5/submit-validation.html">Submit &amp; Native Validation</a> — Try submitting with a missing or invalid required value, then correct it and submit again.</p></div></section>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

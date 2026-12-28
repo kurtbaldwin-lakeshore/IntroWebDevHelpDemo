@@ -3,49 +3,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Text, Email, Tel, Number &amp; Date Inputs — LP5 — Forms</title>
+<title>Common Input Types — LP5 — Forms</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<a href="index.html">LP5 — Forms</a>
-<span class="sep">/</span>
-<span class="current">Text, Email, Tel, Number &amp; Date Inputs</span></div>
-</header>
-<main>
-<div class="topic-hero">
-  <h1>Text, Email, Tel, Number &amp; Date Inputs</h1>
-  <p>The type attribute changes how a browser validates and displays an input — email checks for an @ sign, number shows spinner arrows, date shows a picker.</p>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP5 — Forms</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Common Input Types</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Common Input Types</h1><p>Input types give browsers appropriate controls and validation.</p></div>
 <h2 class="block-title">Live Demo</h2>
-<div class="demo-box">
-<div style="display:grid;gap:10px;max-width:280px;"><input type="text" placeholder="Full name" style="padding:8px;border:1px solid #DED9CC;border-radius:6px;"><input type="email" placeholder="you@example.com" style="padding:8px;border:1px solid #DED9CC;border-radius:6px;"><input type="tel" placeholder="555-123-4567" style="padding:8px;border:1px solid #DED9CC;border-radius:6px;"><input type="number" value="1" style="padding:8px;border:1px solid #DED9CC;border-radius:6px;"><input type="date" style="padding:8px;border:1px solid #DED9CC;border-radius:6px;"></div>
-</div>
-
+<div class="demo-box"><form class="practice-form" action="about:blank" method="get">
+<label for="visitor">Fictional visitor name</label>
+<input type="text" id="visitor" name="visitor" required>
+<label for="email">Example email</label>
+<input type="email" id="email" name="email" placeholder="trail@example.com">
+<label for="phone">Fictional phone</label>
+<input type="tel" id="phone" name="phone">
+<label for="group-size">Group size (1–8)</label>
+<input type="number" id="group-size" name="group-size" min="1" max="8">
+<label for="visit-date">Practice visit date</label>
+<input type="date" id="visit-date" name="visit-date">
+<label for="website">Example website</label>
+<input type="url" id="website" name="website" placeholder="https://example.com">
+  <button type="submit">Submit practice form</button>
+  <p id="practice-result" role="status"></p>
+</form></div>
 <h2 class="block-title">Code</h2>
-<div class="code-blocks">
-    <div class="code-panel">
-      <div class="code-panel-header">HTML</div>
-      <pre><code>&lt;<span class="tag">input</span> type=<span class="str">"text"</span> placeholder=<span class="str">"Full name"</span>&gt;
-&lt;<span class="tag">input</span> type=<span class="str">"email"</span> placeholder=<span class="str">"you@example.com"</span>&gt;
-&lt;<span class="tag">input</span> type=<span class="str">"tel"</span> placeholder=<span class="str">"555-123-4567"</span>&gt;
-&lt;<span class="tag">input</span> type=<span class="str">"number"</span> value=<span class="str">"1"</span>&gt;
-&lt;<span class="tag">input</span> type=<span class="str">"date"</span>&gt;</code></pre>
-    </div>
-</div>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">form</span> class=&quot;practice-form&quot; action=&quot;about:blank&quot; method=&quot;get&quot;&gt;
+&lt;<span class="tag">label</span> for=&quot;visitor&quot;&gt;Fictional visitor name&lt;/<span class="tag">label</span>&gt;
+&lt;<span class="tag">input</span> type=&quot;text&quot; id=&quot;visitor&quot; name=&quot;visitor&quot; required&gt;
+&lt;<span class="tag">label</span> for=&quot;email&quot;&gt;Example email&lt;/<span class="tag">label</span>&gt;
+&lt;<span class="tag">input</span> type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot; placeholder=&quot;trail@example.com&quot;&gt;
+&lt;<span class="tag">label</span> for=&quot;phone&quot;&gt;Fictional phone&lt;/<span class="tag">label</span>&gt;
+&lt;<span class="tag">input</span> type=&quot;tel&quot; id=&quot;phone&quot; name=&quot;phone&quot;&gt;
+&lt;<span class="tag">label</span> for=&quot;group-size&quot;&gt;Group size (1–8)&lt;/<span class="tag">label</span>&gt;
+&lt;<span class="tag">input</span> type=&quot;number&quot; id=&quot;group-size&quot; name=&quot;group-size&quot; min=&quot;1&quot; max=&quot;8&quot;&gt;
+&lt;<span class="tag">label</span> for=&quot;visit-date&quot;&gt;Practice visit date&lt;/<span class="tag">label</span>&gt;
+&lt;<span class="tag">input</span> type=&quot;date&quot; id=&quot;visit-date&quot; name=&quot;visit-date&quot;&gt;
+&lt;<span class="tag">label</span> for=&quot;website&quot;&gt;Example website&lt;/<span class="tag">label</span>&gt;
+&lt;<span class="tag">input</span> type=&quot;url&quot; id=&quot;website&quot; name=&quot;website&quot; placeholder=&quot;https://example.com&quot;&gt;
+  &lt;<span class="tag">button</span> type=&quot;submit&quot;&gt;Submit practice form&lt;/<span class="tag">button</span>&gt;
+  &lt;<span class="tag">p</span> id=&quot;practice-result&quot; role=&quot;status&quot;&gt;&lt;/<span class="tag">p</span>&gt;
+&lt;/<span class="tag">form</span>&gt;</code></pre></div></div>
+<div class="topic-note">Use fictional data only. Native validation runs first; the reference site cancels submission and shows a local message. The action points to about:blank (a local blank browser page), not a server. If scripting is disabled, the practice result message will not appear; no server submission is made. The HTML demonstrates GET; POST sends a request body to a server endpoint. GitHub Pages does not process form submissions. The tel type does not establish a universal telephone format.</div>
 
-
-<nav class="topic-footnav">
-  <span></span>
-  <a class="to-index" href="index.html">LP5 — Forms topics</a>
-  <a href="radio-fieldset.html">Next →</a>
-</nav>
-
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="labels.html">← Previous</a><a class="to-index" href="index.html">LP5 — Forms topics</a><a href="radio-fieldset.html">Next →</a></nav>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

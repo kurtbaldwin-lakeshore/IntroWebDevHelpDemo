@@ -5,48 +5,73 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ordered Lists — LP2 — Lists, Images &amp; Tables</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<a href="index.html">LP2 — Lists, Images &amp; Tables</a>
-<span class="sep">/</span>
-<span class="current">Ordered Lists</span></div>
-</header>
-<main>
-<div class="topic-hero">
-  <h1>Ordered Lists</h1>
-  <p>Use ol when the order of items matters — like steps in a process. The browser numbers items automatically.</p>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP2 — Lists, Images &amp; Tables</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Ordered Lists</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Ordered Lists</h1><p>Use ol when sequence matters. HTML type changes the numbering; start and reversed control the sequence.</p></div>
 <h2 class="block-title">Live Demo</h2>
-<div class="demo-box">
-<ol style="margin:0;padding-left:20px;"><li>Preheat the oven to 350°F</li><li>Mix dry ingredients</li><li>Fold in wet ingredients</li><li>Bake for 25 minutes</li></ol>
-</div>
-
+<div class="demo-box"><h3>Default decimal</h3>
+<ol>
+  <li>Save the file</li>
+  <li>Open it in Chrome</li>
+  <li>Refresh after editing</li>
+</ol>
+<h3>Uppercase Roman numerals</h3>
+<ol type="I"><li>Prepare</li><li>Practice</li></ol>
+<h3>Lowercase Roman numerals</h3>
+<ol type="i"><li>Prepare</li><li>Practice</li></ol>
+<h3>Uppercase letters</h3>
+<ol type="A"><li>North</li><li>South</li></ol>
+<h3>Lowercase letters</h3>
+<ol type="a"><li>North</li><li>South</li></ol>
+<h3>Start at four</h3>
+<ol start="4"><li>Review</li><li>Publish</li></ol>
+<h3>Count down</h3>
+<ol reversed><li>Third</li><li>Second</li><li>First</li></ol>
+<h3>Nested ordered list</h3>
+<ol>
+  <li>Plan
+    <ol type="a"><li>Choose a topic</li><li>Sketch a page</li></ol>
+  </li>
+  <li>Build</li>
+</ol></div>
 <h2 class="block-title">Code</h2>
-<div class="code-blocks">
-    <div class="code-panel">
-      <div class="code-panel-header">HTML</div>
-      <pre><code>&lt;<span class="tag">ol</span>&gt;
-  &lt;<span class="tag">li</span>&gt;Preheat the oven to 350°F&lt;/<span class="tag">li</span>&gt;
-  &lt;<span class="tag">li</span>&gt;Mix dry ingredients&lt;/<span class="tag">li</span>&gt;
-  &lt;<span class="tag">li</span>&gt;Fold in wet ingredients&lt;/<span class="tag">li</span>&gt;
-  &lt;<span class="tag">li</span>&gt;Bake for 25 minutes&lt;/<span class="tag">li</span>&gt;
-&lt;/<span class="tag">ol</span>&gt;</code></pre>
-    </div>
-</div>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">h3</span>&gt;Default decimal&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span>&gt;
+  &lt;<span class="tag">li</span>&gt;Save the file&lt;/<span class="tag">li</span>&gt;
+  &lt;<span class="tag">li</span>&gt;Open it in Chrome&lt;/<span class="tag">li</span>&gt;
+  &lt;<span class="tag">li</span>&gt;Refresh after editing&lt;/<span class="tag">li</span>&gt;
+&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Uppercase Roman numerals&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> type=&quot;I&quot;&gt;&lt;<span class="tag">li</span>&gt;Prepare&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Practice&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Lowercase Roman numerals&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> type=&quot;i&quot;&gt;&lt;<span class="tag">li</span>&gt;Prepare&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Practice&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Uppercase letters&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> type=&quot;A&quot;&gt;&lt;<span class="tag">li</span>&gt;North&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;South&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Lowercase letters&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> type=&quot;a&quot;&gt;&lt;<span class="tag">li</span>&gt;North&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;South&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Start at four&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> start=&quot;4&quot;&gt;&lt;<span class="tag">li</span>&gt;Review&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Publish&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Count down&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span> reversed&gt;&lt;<span class="tag">li</span>&gt;Third&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Second&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;First&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+&lt;<span class="tag">h3</span>&gt;Nested ordered list&lt;/<span class="tag">h3</span>&gt;
+&lt;<span class="tag">ol</span>&gt;
+  &lt;<span class="tag">li</span>&gt;Plan
+    &lt;<span class="tag">ol</span> type=&quot;a&quot;&gt;&lt;<span class="tag">li</span>&gt;Choose a topic&lt;/<span class="tag">li</span>&gt;&lt;<span class="tag">li</span>&gt;Sketch a page&lt;/<span class="tag">li</span>&gt;&lt;/<span class="tag">ol</span>&gt;
+  &lt;/<span class="tag">li</span>&gt;
+  &lt;<span class="tag">li</span>&gt;Build&lt;/<span class="tag">li</span>&gt;
+&lt;/<span class="tag">ol</span>&gt;</code></pre></div></div>
+<div class="topic-note">The default is type="1". Use CSS list-style-type for visual bullet styling beginning in LP6; avoid the obsolete type attribute on ul.</div>
 
-
-<nav class="topic-footnav">
-  <span></span>
-  <a class="to-index" href="index.html">LP2 — Lists, Images &amp; Tables topics</a>
-  <a href="unordered-lists.html">Next →</a>
-</nav>
-
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="unordered-lists.html">← Previous</a><a class="to-index" href="index.html">LP2 — Lists, Images &amp; Tables topics</a><a href="special-characters.html">Next →</a></nav>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

@@ -3,55 +3,51 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>display — LP7 — Selectors, Box Model &amp; External CSS</title>
+<title>Display Values — LP7 — Selectors, Box Model &amp; External CSS</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+<style>
+.display-demo span { color: #245272; background: white; padding: .25rem; border: 1px solid #245272; }
+.display-demo .block { display: block; }
+.display-demo .inline { display: inline; }
+.display-demo .inline-block { display: inline-block; max-width: 100%; }
+.display-demo .hidden { display: none; }
+.display-demo .flex { display: flex; flex-wrap: wrap; gap: .5rem; }
+</style>
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<a href="index.html">LP7 — Selectors, Box Model &amp; External CSS</a>
-<span class="sep">/</span>
-<span class="current">display</span></div>
-</header>
-<main>
-<div class="topic-hero">
-  <h1>display</h1>
-  <p>display controls how an element participates in page layout — whether it starts a new line, flows in text, or disappears entirely.</p>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP7 — Selectors, Box Model &amp; External CSS</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Display Values</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Display Values</h1><p>Compare block, inline, inline-block, none, and flex.</p></div>
 <h2 class="block-title">Live Demo</h2>
-<div class="demo-box">
-<div style="display:inline-block;background:#3A7CA5;color:#fff;padding:8px 14px;border-radius:6px;">display: inline-block;</div> <span style="color:#5B5F78;">flows right next to it</span>
-</div>
-
+<div class="demo-box"><div class="display-demo">
+  <p><span class="block">Block one</span><span class="block">Block two</span></p>
+  <p><span class="inline">Inline one</span> <span class="inline">Inline two</span></p>
+  <p><span class="inline-block">Inline-block one</span> <span class="inline-block">Inline-block two</span></p>
+  <p>Visible text <span class="hidden">This is hidden</span></p>
+  <div class="flex"><span>Flex one</span><span>Flex two</span></div>
+</div></div>
 <h2 class="block-title">Code</h2>
-<div class="code-blocks two-col">
-    <div class="code-panel">
-      <div class="code-panel-header">HTML</div>
-      <pre><code>&lt;<span class="tag">div</span> class=<span class="str">"badge"</span>&gt;display: inline-block;&lt;/<span class="tag">div</span>&gt;
-&lt;<span class="tag">span</span>&gt;flows right next to it&lt;/<span class="tag">span</span>&gt;</code></pre>
-    </div>
-    <div class="code-panel">
-      <div class="code-panel-header">style.css</div>
-      <pre><code>.badge {
-  <span class="prop">display</span>: inline-block;
-  <span class="prop">padding</span>: 8px 14px;
-  <span class="prop">background</span>: #3A7CA5;
-  <span class="prop">color</span>: #fff;
-}</code></pre>
-    </div>
-</div>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">div</span> class=&quot;display-demo&quot;&gt;
+  &lt;<span class="tag">p</span>&gt;&lt;<span class="tag">span</span> class=&quot;block&quot;&gt;Block one&lt;/<span class="tag">span</span>&gt;&lt;<span class="tag">span</span> class=&quot;block&quot;&gt;Block two&lt;/<span class="tag">span</span>&gt;&lt;/<span class="tag">p</span>&gt;
+  &lt;<span class="tag">p</span>&gt;&lt;<span class="tag">span</span> class=&quot;inline&quot;&gt;Inline one&lt;/<span class="tag">span</span>&gt; &lt;<span class="tag">span</span> class=&quot;inline&quot;&gt;Inline two&lt;/<span class="tag">span</span>&gt;&lt;/<span class="tag">p</span>&gt;
+  &lt;<span class="tag">p</span>&gt;&lt;<span class="tag">span</span> class=&quot;inline-block&quot;&gt;Inline-block one&lt;/<span class="tag">span</span>&gt; &lt;<span class="tag">span</span> class=&quot;inline-block&quot;&gt;Inline-block two&lt;/<span class="tag">span</span>&gt;&lt;/<span class="tag">p</span>&gt;
+  &lt;<span class="tag">p</span>&gt;Visible text &lt;<span class="tag">span</span> class=&quot;hidden&quot;&gt;This is hidden&lt;/<span class="tag">span</span>&gt;&lt;/<span class="tag">p</span>&gt;
+  &lt;<span class="tag">div</span> class=&quot;flex&quot;&gt;&lt;<span class="tag">span</span>&gt;Flex one&lt;/<span class="tag">span</span>&gt;&lt;<span class="tag">span</span>&gt;Flex two&lt;/<span class="tag">span</span>&gt;&lt;/<span class="tag">div</span>&gt;
+&lt;/<span class="tag">div</span>&gt;</code></pre></div><div class="code-panel"><div class="code-panel-header">CSS</div><pre tabindex="0" aria-label="CSS code sample"><code>.display-demo span { color: #245272; background: white; padding: .25rem; border: 1px solid #245272; }
+.display-demo .block { display: block; }
+.display-demo .inline { display: inline; }
+.display-demo .inline-block { display: inline-block; max-width: 100%; }
+.display-demo .hidden { display: none; }
+.display-demo .flex { display: flex; flex-wrap: wrap; gap: .5rem; }</code></pre></div></div>
+<div class="topic-note">display: none also removes content from the accessibility tree; it is not the right way to make screen-reader-only text.</div>
 
-
-<nav class="topic-footnav">
-  <a href="margin.html">← Previous</a>
-  <a class="to-index" href="index.html">LP7 — Selectors, Box Model &amp; External CSS topics</a>
-  <a href="flexbox-basics.html">Next →</a>
-</nav>
-
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="margin.html">← Previous</a><a class="to-index" href="index.html">LP7 — Selectors, Box Model &amp; External CSS topics</a><a href="float.html">Next →</a></nav>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

@@ -5,52 +5,50 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>External Stylesheet — LP7 — Selectors, Box Model &amp; External CSS</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<a href="index.html">LP7 — Selectors, Box Model &amp; External CSS</a>
-<span class="sep">/</span>
-<span class="current">External Stylesheet</span></div>
-</header>
-<main>
-<div class="topic-hero">
-  <h1>External Stylesheet</h1>
-  <p>A link tag in the head connects an HTML page to an external CSS file. One stylesheet can style every page that links to it.</p>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP7 — Selectors, Box Model &amp; External CSS</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">External Stylesheet</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>External Stylesheet</h1><p>Link the same stylesheet from the head of multiple HTML files. Edit one CSS file and both pages change.</p></div>
 <h2 class="block-title">Live Demo</h2>
-<div class="demo-box">
-<p style="margin:0;color:#5B5F78;">This is the moment every inline style attribute gets deleted and replaced by rules living in one shared file.</p>
-</div>
-
+<div class="demo-box"><iframe class="sample-frame" src="samples/home.html" title="Two pages with a shared external stylesheet"></iframe><p><a href="samples/home.html">Open sample HTML</a> · <a href="samples/trail.css">Open the actual CSS file</a></p></div>
 <h2 class="block-title">Code</h2>
-<div class="code-blocks two-col">
-    <div class="code-panel">
-      <div class="code-panel-header">HTML</div>
-      <pre><code>&lt;<span class="tag">head</span>&gt;
-  &lt;<span class="tag">link</span> rel=<span class="str">"stylesheet"</span> href=<span class="str">"css/style.css"</span>&gt;
-&lt;/<span class="tag">head</span>&gt;</code></pre>
-    </div>
-    <div class="code-panel">
-      <div class="code-panel-header">style.css</div>
-      <pre><code><span class="cmt">/* All the rules that used to be
-   inline style="" attributes now
-   live here instead */</span>
-p { <span class="prop">color</span>: #5B5F78; }</code></pre>
-    </div>
-</div>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML (samples/home.html)</div><pre tabindex="0" aria-label="HTML (samples/home.html) code sample"><code>&lt;!DOCTYPE html&gt;
+&lt;<span class="tag">html</span> lang=&quot;en&quot;&gt;
+&lt;<span class="tag">head</span>&gt;
+  &lt;<span class="tag">meta</span> charset=&quot;UTF-8&quot;&gt;
+  &lt;<span class="tag">meta</span> name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;<span class="tag">title</span>&gt;Styled trail home&lt;/<span class="tag">title</span>&gt;
+  &lt;<span class="tag">link</span> rel=&quot;stylesheet&quot; href=&quot;trail.css&quot;&gt;
+&lt;/<span class="tag">head</span>&gt;
+&lt;<span class="tag">body</span>&gt;
+  &lt;<span class="tag">a</span> href=&quot;#main&quot;&gt;Skip to main content&lt;/<span class="tag">a</span>&gt;
+&lt;<span class="tag">header</span>&gt;&lt;<span class="tag">nav</span> aria-label=&quot;Main navigation&quot;&gt;
+  &lt;<span class="tag">a</span> href=&quot;home.html&quot; aria-current=&quot;page&quot;&gt;Home&lt;/<span class="tag">a</span>&gt;
+  &lt;<span class="tag">a</span> href=&quot;trails.html&quot;&gt;Trails&lt;/<span class="tag">a</span>&gt;
+&lt;/<span class="tag">nav</span>&gt;&lt;/<span class="tag">header</span>&gt;
+&lt;<span class="tag">main</span> id=&quot;main&quot; tabindex=&quot;-1&quot;&gt;
+  &lt;<span class="tag">h1</span>&gt;Trail home&lt;/<span class="tag">h1</span>&gt;
+  &lt;<span class="tag">p</span>&gt;Both pages share trail.css.&lt;/<span class="tag">p</span>&gt;
+&lt;/<span class="tag">main</span>&gt;&lt;<span class="tag">footer</span>&gt;Practice example&lt;/<span class="tag">footer</span>&gt;
+&lt;/<span class="tag">body</span>&gt;
+&lt;/<span class="tag">html</span>&gt;</code></pre></div><div class="code-panel"><div class="code-panel-header">CSS (samples/trail.css)</div><pre tabindex="0" aria-label="CSS (samples/trail.css) code sample"><code>body {
+  color: #245272;
+  background: #fff;
+  font-family: system-ui, sans-serif;
+}
+h1 { color: #245272; }
+a { color: #245272; }</code></pre></div></div>
 
 
-<nav class="topic-footnav">
-  <a href="flexbox-basics.html">← Previous</a>
-  <a class="to-index" href="index.html">LP7 — Selectors, Box Model &amp; External CSS topics</a>
-  <span></span>
-</nav>
-
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="embedded-stylesheet.html">← Previous</a><a class="to-index" href="index.html">LP7 — Selectors, Box Model &amp; External CSS topics</a><a href="element-selectors.html">Next →</a></nav>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

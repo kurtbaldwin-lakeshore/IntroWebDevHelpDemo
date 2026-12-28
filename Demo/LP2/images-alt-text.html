@@ -5,46 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Images &amp; Alt Text — LP2 — Lists, Images &amp; Tables</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<a href="index.html">LP2 — Lists, Images &amp; Tables</a>
-<span class="sep">/</span>
-<span class="current">Images &amp; Alt Text</span></div>
-</header>
-<main>
-<div class="topic-hero">
-  <h1>Images &amp; Alt Text</h1>
-  <p>Every img needs an alt attribute. If the image conveys information, describe it. If it’s purely decorative, use an empty alt so screen readers skip it.</p>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP2 — Lists, Images &amp; Tables</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Images &amp; Alt Text</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Images &amp; Alt Text</h1><p>Real images use src and alt. Describe an informative image in context; a redundant decorative image uses empty alt.</p></div>
 <h2 class="block-title">Live Demo</h2>
-<div class="demo-box">
-<div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center;"><div style="width:120px;height:80px;background:#3A7CA5;border-radius:6px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:0.75rem;text-align:center;padding:6px;">stand-in for &lt;img&gt;</div><p style="margin:0;font-size:0.9rem;color:#5B5F78;">alt=“A red barn at sunset” describes what the image shows.</p></div>
-</div>
-
+<div class="demo-box"><figure>
+  <img src="../assets/images/granite-peak-slope.jpg" width="1600" height="840" alt="Snow-covered ski slope at Granite Peak">
+  <figcaption>Informative trail photo.</figcaption>
+</figure>
+<p>Winter trail scenery:</p>
+<img src="../assets/images/nordic-trail.jpg" width="1600" height="840" alt=""></div>
 <h2 class="block-title">Code</h2>
-<div class="code-blocks">
-    <div class="code-panel">
-      <div class="code-panel-header">HTML</div>
-      <pre><code>&lt;<span class="tag">img</span> src=<span class="str">"barn.jpg"</span> alt=<span class="str">"A red barn at sunset"</span>&gt;
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">figure</span>&gt;
+  &lt;<span class="tag">img</span> src=&quot;../assets/images/granite-peak-slope.jpg&quot; width=&quot;1600&quot; height=&quot;840&quot; alt=&quot;Snow-covered ski slope at Granite Peak&quot;&gt;
+  &lt;<span class="tag">figcaption</span>&gt;Informative trail photo.&lt;/<span class="tag">figcaption</span>&gt;
+&lt;/<span class="tag">figure</span>&gt;
+&lt;<span class="tag">p</span>&gt;Winter trail scenery:&lt;/<span class="tag">p</span>&gt;
+&lt;<span class="tag">img</span> src=&quot;../assets/images/nordic-trail.jpg&quot; width=&quot;1600&quot; height=&quot;840&quot; alt=&quot;&quot;&gt;</code></pre></div></div>
+<div class="topic-note">The second photo is decorative in this context. Place images in an images folder; match the case of filenames and use a relative path. Inspect the alt attribute and confirm the file loads.</div>
 
-<span class="cmt">&lt;!-- Purely decorative image --&gt;</span>
-&lt;<span class="tag">img</span> src=<span class="str">"swirl-divider.png"</span> alt=<span class="str">""</span>&gt;</code></pre>
-    </div>
-</div>
-
-
-<nav class="topic-footnav">
-  <a href="unordered-lists.html">← Previous</a>
-  <a class="to-index" href="index.html">LP2 — Lists, Images &amp; Tables topics</a>
-  <a href="data-tables.html">Next →</a>
-</nav>
-
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="special-characters.html">← Previous</a><a class="to-index" href="index.html">LP2 — Lists, Images &amp; Tables topics</a><a href="data-tables.html">Next →</a></nav>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

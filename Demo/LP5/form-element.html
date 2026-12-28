@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete Form Element — LP5 — Forms</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP5 — Forms</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Complete Form Element</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Complete Form Element</h1><p>Wrap controls inside form; use action, method, associated labels, names and a submit button.</p></div>
+<h2 class="block-title">Live Demo</h2>
+<div class="demo-box"><form class="practice-form" action="about:blank" method="get">
+<label for="trail">Favorite fictional trail</label>
+<input type="text" id="trail" name="trail" required>
+  <button type="submit">Submit practice form</button>
+  <p id="practice-result" role="status"></p>
+</form></div>
+<h2 class="block-title">Code</h2>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">form</span> class=&quot;practice-form&quot; action=&quot;about:blank&quot; method=&quot;get&quot;&gt;
+&lt;<span class="tag">label</span> for=&quot;trail&quot;&gt;Favorite fictional trail&lt;/<span class="tag">label</span>&gt;
+&lt;<span class="tag">input</span> type=&quot;text&quot; id=&quot;trail&quot; name=&quot;trail&quot; required&gt;
+  &lt;<span class="tag">button</span> type=&quot;submit&quot;&gt;Submit practice form&lt;/<span class="tag">button</span>&gt;
+  &lt;<span class="tag">p</span> id=&quot;practice-result&quot; role=&quot;status&quot;&gt;&lt;/<span class="tag">p</span>&gt;
+&lt;/<span class="tag">form</span>&gt;</code></pre></div></div>
+<div class="topic-note">Use fictional data only. Native validation runs first; the reference site cancels submission and shows a local message. The action points to about:blank (a local blank browser page), not a server. If scripting is disabled, the practice result message will not appear; no server submission is made. The HTML demonstrates GET; POST sends a request body to a server endpoint. GitHub Pages does not process form submissions. </div>
+
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="index.html">← LP topics</a><a class="to-index" href="index.html">LP5 — Forms topics</a><a href="labels.html">Next →</a></nav>
+</main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
+</body>
+</html>

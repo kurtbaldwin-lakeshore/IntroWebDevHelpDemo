@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multi-page Navigation — LP3 — Links &amp; Multi-Page Sites</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP3 — Links &amp; Multi-Page Sites</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Multi-page Navigation</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Multi-page Navigation</h1><p>Use consistent navigation on every page and indicate the current page with aria-current=&quot;page&quot;.</p></div>
+<h2 class="block-title">Live Demo</h2>
+<div class="demo-box"><iframe class="sample-frame" src="samples/home.html" title="Working two-page navigation sample"></iframe><p><a href="samples/home.html">Open two-page sample</a></p></div>
+<h2 class="block-title">Code</h2>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;!DOCTYPE html&gt;
+&lt;<span class="tag">html</span> lang=&quot;en&quot;&gt;
+&lt;<span class="tag">head</span>&gt;
+  &lt;<span class="tag">meta</span> charset=&quot;UTF-8&quot;&gt;
+  &lt;<span class="tag">meta</span> name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;<span class="tag">title</span>&gt;Trail Notes — Home&lt;/<span class="tag">title</span>&gt;
+
+&lt;/<span class="tag">head</span>&gt;
+&lt;<span class="tag">body</span>&gt;
+  &lt;<span class="tag">a</span> href=&quot;#main&quot;&gt;Skip to main content&lt;/<span class="tag">a</span>&gt;
+&lt;<span class="tag">header</span>&gt;
+  &lt;<span class="tag">nav</span> aria-label=&quot;Main navigation&quot;&gt;
+    &lt;<span class="tag">a</span> href=&quot;home.html&quot; aria-current=&quot;page&quot;&gt;Home&lt;/<span class="tag">a</span>&gt;
+    &lt;<span class="tag">a</span> href=&quot;trails.html&quot;&gt;Trails&lt;/<span class="tag">a</span>&gt;
+  &lt;/<span class="tag">nav</span>&gt;
+&lt;/<span class="tag">header</span>&gt;
+&lt;<span class="tag">main</span> id=&quot;main&quot; tabindex=&quot;-1&quot;&gt;
+  &lt;<span class="tag">h1</span>&gt;Home&lt;/<span class="tag">h1</span>&gt;
+  &lt;<span class="tag">p</span>&gt;Trail Notes navigation practice.&lt;/<span class="tag">p</span>&gt;
+&lt;/<span class="tag">main</span>&gt;
+&lt;<span class="tag">footer</span>&gt;Trail Notes&lt;/<span class="tag">footer</span>&gt;
+&lt;/<span class="tag">body</span>&gt;
+&lt;/<span class="tag">html</span>&gt;</code></pre></div></div>
+<div class="topic-note">Each file includes its own title, one h1, a skip link, semantic landmarks and identical navigation order. Change aria-current on the second page.</div>
+
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="phone-download-links.html">← Previous</a><a class="to-index" href="index.html">LP3 — Links &amp; Multi-Page Sites topics</a><a href="index.html">LP topics →</a></nav>
+</main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
+</body>
+</html>

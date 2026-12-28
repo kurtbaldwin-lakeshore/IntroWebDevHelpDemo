@@ -3,47 +3,48 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Headings (h1–h3) — LP1 — The Web Editor &amp; First HTML</title>
+<title>Headings (h1–h6) — LP1 — The Web Editor &amp; First HTML</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<a href="index.html">LP1 — The Web Editor &amp; First HTML</a>
-<span class="sep">/</span>
-<span class="current">Headings (h1–h3)</span></div>
-</header>
-<main>
-<div class="topic-hero">
-  <h1>Headings (h1–h3)</h1>
-  <p>Headings create the outline of your page. Every page gets exactly one h1; h2 and h3 nest underneath it in order.</p>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP1 — The Web Editor &amp; First HTML</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Headings (h1–h6)</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Headings (h1–h6)</h1><p>Use one h1 per course page and nest headings in logical order. Use only the levels your content needs.</p></div>
 <h2 class="block-title">Live Demo</h2>
-<div class="demo-box">
-<h1 style="margin:0 0 8px;">Page Title (h1)</h1><h2 style="margin:0 0 8px;color:#3A7CA5;">Section Heading (h2)</h2><h3 style="margin:0;color:#5B5F78;">Subsection Heading (h3)</h3>
-</div>
-
+<div class="demo-box"><iframe class="sample-frame tall-frame" src="samples/headings.html" title="Independent heading hierarchy example"></iframe><p><a href="samples/headings.html">Open the heading example</a></p></div>
 <h2 class="block-title">Code</h2>
-<div class="code-blocks">
-    <div class="code-panel">
-      <div class="code-panel-header">HTML</div>
-      <pre><code>&lt;<span class="tag">h1</span>&gt;Page Title&lt;/<span class="tag">h1</span>&gt;
-&lt;<span class="tag">h2</span>&gt;Section Heading&lt;/<span class="tag">h2</span>&gt;
-&lt;<span class="tag">h3</span>&gt;Subsection Heading&lt;/<span class="tag">h3</span>&gt;</code></pre>
-    </div>
-</div>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;!DOCTYPE html&gt;
+&lt;<span class="tag">html</span> lang=&quot;en&quot;&gt;
+&lt;<span class="tag">head</span>&gt;
+  &lt;<span class="tag">meta</span> charset=&quot;UTF-8&quot;&gt;
+  &lt;<span class="tag">meta</span> name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;<span class="tag">title</span>&gt;Heading hierarchy&lt;/<span class="tag">title</span>&gt;
 
+&lt;/<span class="tag">head</span>&gt;
+&lt;<span class="tag">body</span>&gt;
+  &lt;<span class="tag">a</span> href=&quot;#main&quot;&gt;Skip to main content&lt;/<span class="tag">a</span>&gt;
+&lt;<span class="tag">main</span> id=&quot;main&quot; tabindex=&quot;-1&quot;&gt;
+  &lt;<span class="tag">h1</span>&gt;Park Guide&lt;/<span class="tag">h1</span>&gt;
+  &lt;<span class="tag">h2</span>&gt;Trails&lt;/<span class="tag">h2</span>&gt;
+  &lt;<span class="tag">h3</span>&gt;North Trail&lt;/<span class="tag">h3</span>&gt;
+  &lt;<span class="tag">h4</span>&gt;Trail conditions&lt;/<span class="tag">h4</span>&gt;
+  &lt;<span class="tag">h5</span>&gt;Winter conditions&lt;/<span class="tag">h5</span>&gt;
+  &lt;<span class="tag">h6</span>&gt;Equipment notes&lt;/<span class="tag">h6</span>&gt;
+  &lt;<span class="tag">h2</span>&gt;Visitor Center&lt;/<span class="tag">h2</span>&gt;
+&lt;/<span class="tag">main</span>&gt;
+&lt;<span class="tag">footer</span>&gt;Heading hierarchy practice&lt;/<span class="tag">footer</span>&gt;
+&lt;/<span class="tag">body</span>&gt;
+&lt;/<span class="tag">html</span>&gt;</code></pre></div></div>
+<div class="topic-note">Do not choose a heading element merely because of its default size.</div>
 
-<nav class="topic-footnav">
-  <a href="document-shell.html">← Previous</a>
-  <a class="to-index" href="index.html">LP1 — The Web Editor &amp; First HTML topics</a>
-  <a href="paragraphs.html">Next →</a>
-</nav>
-
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="document-shell.html">← Previous</a><a class="to-index" href="index.html">LP1 — The Web Editor &amp; First HTML topics</a><a href="paragraphs.html">Next →</a></nav>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

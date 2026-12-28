@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relative &amp; Absolute Positioning — LP7 — Selectors, Box Model &amp; External CSS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+
+<style>
+.position-practice { position: relative; min-height: 7rem; padding: 3rem 1rem 1rem; background: white; color: #245272; border: 1px solid #245272; }
+.position-practice .badge { position: absolute; top: .5rem; right: .5rem; padding: .25rem .5rem; background: #245272; color: white; }
+</style>
+<script src="../assets/practice.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP7 — Selectors, Box Model &amp; External CSS</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">Relative &amp; Absolute Positioning</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>Relative &amp; Absolute Positioning</h1><p>A positioned ancestor establishes the reference for its absolutely positioned descendant. Leave space so content does not overlap.</p></div>
+<h2 class="block-title">Live Demo</h2>
+<div class="demo-box"><div class="position-practice">
+  <span class="badge">New</span>
+  <p>Trail Guide</p>
+  <p>Local practice routes.</p>
+</div></div>
+<h2 class="block-title">Code</h2>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">div</span> class=&quot;position-practice&quot;&gt;
+  &lt;<span class="tag">span</span> class=&quot;badge&quot;&gt;New&lt;/<span class="tag">span</span>&gt;
+  &lt;<span class="tag">p</span>&gt;Trail Guide&lt;/<span class="tag">p</span>&gt;
+  &lt;<span class="tag">p</span>&gt;Local practice routes.&lt;/<span class="tag">p</span>&gt;
+&lt;/<span class="tag">div</span>&gt;</code></pre></div><div class="code-panel"><div class="code-panel-header">CSS</div><pre tabindex="0" aria-label="CSS code sample"><code>.position-practice { position: relative; min-height: 7rem; padding: 3rem 1rem 1rem; background: white; color: #245272; border: 1px solid #245272; }
+.position-practice .badge { position: absolute; top: .5rem; right: .5rem; padding: .25rem .5rem; background: #245272; color: white; }</code></pre></div></div>
+
+
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="float.html">← Previous</a><a class="to-index" href="index.html">LP7 — Selectors, Box Model &amp; External CSS topics</a><a href="flexbox-basics.html">Next →</a></nav>
+</main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
+</body>
+</html>

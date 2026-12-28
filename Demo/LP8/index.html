@@ -5,56 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LP8 — Typography, Navigation &amp; Accessibility — Topics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<span class="current">LP8 — Typography, Navigation &amp; Accessibility</span></div>
-</header>
-<main>
-<h1 class="hub-title">LP8 — Typography, Navigation &amp; Accessibility</h1>
-<p class="hub-sub">Building a real design system — custom properties, typography, navigation, and focus states.</p>
-<div class="card-grid">
-<a class="lp-card" href="custom-properties.html">
-  <span class="lp-num">01</span>
-  <span class="lp-name">Custom Properties</span>
-  <p class="lp-desc">Define a value once in :root, reuse it everywhere.</p>
-</a>
-<a class="lp-card" href="google-fonts.html">
-  <span class="lp-num">02</span>
-  <span class="lp-name">Google Fonts</span>
-  <p class="lp-desc">Loading a web font, with a system fallback.</p>
-</a>
-<a class="lp-card" href="typographic-scale.html">
-  <span class="lp-num">03</span>
-  <span class="lp-name">Typographic Scale</span>
-  <p class="lp-desc">A consistent set of rem-based font sizes.</p>
-</a>
-<a class="lp-card" href="navigation-styling.html">
-  <span class="lp-num">04</span>
-  <span class="lp-name">Navigation Styling</span>
-  <p class="lp-desc">A horizontal Flexbox nav with hover and aria-current.</p>
-</a>
-<a class="lp-card" href="background-image.html">
-  <span class="lp-num">05</span>
-  <span class="lp-name">background-image</span>
-  <p class="lp-desc">url(), gradients, and layering the two together.</p>
-</a>
-<a class="lp-card" href="focus-visible.html">
-  <span class="lp-num">06</span>
-  <span class="lp-name">:focus-visible</span>
-  <p class="lp-desc">A focus ring for keyboard users only, not mouse clicks.</p>
-</a>
-<a class="lp-card" href="styled-forms.html">
-  <span class="lp-num">07</span>
-  <span class="lp-name">Styled Forms</span>
-  <p class="lp-desc">Consistent borders and font-family: inherit on every input.</p>
-</a>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">LP8 — Typography, Navigation &amp; Accessibility</span></nav></header>
+<main id="main" tabindex="-1">
+<h1 class="hub-title">LP8 — Typography, Navigation &amp; Accessibility</h1><p class="hub-sub">Building a real design system — custom properties, typography, navigation, and focus states.</p><div class="card-grid"><a class="lp-card" href="css-foundation.html"><span class="lp-num">01</span><span class="lp-name">Required CSS Foundation</span><p class="lp-desc">Use these baseline rules on every course website, adapting focus colors to surrounding contrast. Keep reduced-motion support even when no animation is present.</p></a><a class="lp-card" href="custom-properties.html"><span class="lp-num">02</span><span class="lp-name">Custom Properties</span><p class="lp-desc">Define reusable custom properties, then use var() in actual rules. Change one token to update dependent components.</p></a><a class="lp-card" href="google-fonts.html"><span class="lp-num">03</span><span class="lp-name">Google Fonts</span><p class="lp-desc">Load the font and specify a fallback. If the network font cannot load, the fallback remains readable.</p></a><a class="lp-card" href="typographic-scale.html"><span class="lp-num">04</span><span class="lp-name">Typographic Scale</span><p class="lp-desc">Use a consistent scale with rem units rather than unrelated values. Use semantic headings in the actual page.</p></a><a class="lp-card" href="background-image.html"><span class="lp-num">05</span><span class="lp-name">Background Images &amp; Overlays</span><p class="lp-desc">Layer a dark gradient above the actual photo. Decorative backgrounds do not carry essential information.</p></a><a class="lp-card" href="navigation-styling.html"><span class="lp-num">06</span><span class="lp-name">Navigation Styling</span><p class="lp-desc">Combine real links, a current-page marker, wrapping Flexbox and visible interactive states.</p></a><a class="lp-card" href="focus-visible.html"><span class="lp-num">07</span><span class="lp-name">Focus Visible</span><p class="lp-desc">Press Tab and Shift+Tab. Do not remove focus outlines without a clear replacement. Focus-visible reflects browser heuristics, commonly keyboard navigation.</p></a><a class="lp-card" href="styled-forms.html"><span class="lp-num">08</span><span class="lp-name">Styled Forms</span><p class="lp-desc">Style a genuine form with associated labels, inherited fonts, clear boundaries, visible focus and native validation.</p></a></div>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>

@@ -5,43 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>strong &amp; em — LP1 — The Web Editor &amp; First HTML</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
 <link rel="stylesheet" href="../assets/site.css">
+
+
+<script src="../assets/practice.js" defer></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="crumb"><a href="../index.html">All Learning Plans</a>
-<span class="sep">/</span>
-<a href="index.html">LP1 — The Web Editor &amp; First HTML</a>
-<span class="sep">/</span>
-<span class="current">strong &amp; em</span></div>
-</header>
-<main>
-<div class="topic-hero">
-  <h1>strong &amp; em</h1>
-  <p>strong and em add meaning, not just style. Browsers happen to render strong as bold and em as italic, but screen readers announce them differently than plain text.</p>
-</div>
-
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">All Learning Plans</a><span class="sep" aria-hidden="true">/</span><a href="index.html">LP1 — The Web Editor &amp; First HTML</a><span class="sep" aria-hidden="true">/</span><span class="current" aria-current="page">strong &amp; em</span></nav></header>
+<main id="main" tabindex="-1">
+<div class="topic-hero"><h1>strong &amp; em</h1><p>Strong identifies importance; em identifies stress emphasis. Browsers typically render them bold or italic; assistive technology behavior varies.</p></div>
 <h2 class="block-title">Live Demo</h2>
-<div class="demo-box">
-<p style="margin:0;">Don’t forget: the form is <strong>due Friday</strong>, and submissions must be <em>your own original work</em>.</p>
-</div>
-
+<div class="demo-box"><p><strong>Important:</strong> Save your practice file.</p>
+<p>Check the <em>actual</em> filename before opening it.</p></div>
 <h2 class="block-title">Code</h2>
-<div class="code-blocks">
-    <div class="code-panel">
-      <div class="code-panel-header">HTML</div>
-      <pre><code>&lt;<span class="tag">p</span>&gt;Don’t forget: the form is &lt;<span class="tag">strong</span>&gt;due Friday&lt;/<span class="tag">strong</span>&gt;, and submissions must be &lt;<span class="tag">em</span>&gt;your own original work&lt;/<span class="tag">em</span>&gt;.&lt;/<span class="tag">p</span>&gt;</code></pre>
-    </div>
-</div>
+<div class="code-blocks"><div class="code-panel"><div class="code-panel-header">HTML</div><pre tabindex="0" aria-label="HTML code sample"><code>&lt;<span class="tag">p</span>&gt;&lt;<span class="tag">strong</span>&gt;Important:&lt;/<span class="tag">strong</span>&gt; Save your practice file.&lt;/<span class="tag">p</span>&gt;
+&lt;<span class="tag">p</span>&gt;Check the &lt;<span class="tag">em</span>&gt;actual&lt;/<span class="tag">em</span>&gt; filename before opening it.&lt;/<span class="tag">p</span>&gt;</code></pre></div></div>
 
 
-<nav class="topic-footnav">
-  <a href="paragraphs.html">← Previous</a>
-  <a class="to-index" href="index.html">LP1 — The Web Editor &amp; First HTML topics</a>
-  <a href="comments.html">Next →</a>
-</nav>
-
+<nav aria-label="Topic navigation" class="topic-footnav"><a href="paragraphs.html">← Previous</a><a class="to-index" href="index.html">LP1 — The Web Editor &amp; First HTML topics</a><a href="comments.html">Next →</a></nav>
 </main>
+<footer class="site-footer">Introduction to Web Development · <a href="../index.html">All Learning Plans</a></footer>
 </body>
 </html>
