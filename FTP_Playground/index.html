@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure File Transfer Rehearsal</title>
+<link rel="stylesheet" href="style.css">
+<script src="transfer.js" defer>
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to rehearsal</a>
+<header>
+<p>Introduction to Web Development · LP4</p>
+</header>
+<main id="main" tabindex="-1">
+<h1>Secure File Transfer Rehearsal</h1>
+<p>Practice connecting to a fictional server, transferring files while preserving relative paths and verifying a simulated site. This optional, ungraded exercise never contacts a real server. It does not count as the real SFTP transfer required for Checkpoint 2.</p>
+<section aria-labelledby="connect">
+<h2 id="connect">1. Connect to the practice server</h2>
+<form id="connect-form">
+<label for="protocol">Protocol</label>
+<select id="protocol">
+<option value="ftp">FTP (legacy)</option>
+<option value="sftp">SFTP</option>
+</select>
+<label for="server">Training server (fictional)</label>
+<select id="server">
+<option>training.example.test</option>
+<option>unknown.example.test</option>
+</select>
+<button type="submit">Connect</button>
+<button id="disconnect" type="button">Disconnect</button>
+</form>
+<p id="status" role="status">Not connected.</p>
+</section>
+<section aria-labelledby="files">
+<h2 id="files">2. Transfer the website</h2>
+<label for="remote">Destination directory</label>
+<select id="remote">
+<option value="public_html">public_html</option>
+<option value="wrong">scratch (not served)</option>
+</select>
+<div class="view">
+<section>
+<h3>Local project</h3>
+<fieldset>
+<legend>Select files</legend>
+<label>
+<input type="checkbox" name="file" value="index.html"> index.html</label>
+<label>
+<input type="checkbox" name="file" value="details.html"> details.html</label>
+<label>
+<input type="checkbox" name="file" value="images/hills.png"> images/hills.png</label>
+</fieldset>
+<label>
+<input type="checkbox" id="preserve" checked> Preserve relative folder paths</label>
+<button type="button" id="upload">Transfer selected files</button>
+</section>
+<section>
+<h3>Remote directory</h3>
+<p id="directory">No connection</p>
+<ul id="listing">
+<li>No remote files</li>
+</ul>
+</section>
+</div>
+</section>
+<section aria-labelledby="verify">
+<h2 id="verify">3. Verify the simulated published site</h2>
+<button type="button" id="verify-button">Open simulated website</button>
+<p id="result" role="status">Verification not run.</p>
+<div id="preview" hidden>
+<h3>Wisconsin hills</h3>
+<p id="image-status">
+</p>
+<p id="link-status">
+</p>
+</div>
+<button type="button" id="reset">Reset rehearsal</button>
+</section>
+</main>
+<footer>
+<p>No credentials, network requests or personal data. Real practical evidence uses an instructor-approved SFTP server.</p>
+</footer>
+</body>
+</html>
+
