@@ -120,6 +120,7 @@ main {
 .lp-card:hover, .lp-card:focus-visible {
   border-color: var(--blue);
   transform: translateY(-2px);
+   text-decoration: none;
 }
 .lp-card:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
 
